@@ -7,7 +7,7 @@ tags: ["proxmox", "tutorial", "homelab", "backup"]
 
 This is going to be a long one. I have spent countless hours setting up my Proxmox VE and the VM's and LXC containers on it. It occurred to me that it might be wise to have a decent backup solution for this, in case something goes catastrophically wrong. Luckily Proxmox provides a ready-made solution for this and it is called *Proxmox Backup Server* or PBS for short. This post will go through how I set this up on _my_ system.
 
-# Assumptions
+## Assumptions
 I will be making a number of assumptions in this article regarding the setup of the server and about you, namely:
 
 1. It is running Proxmox 8.x or newer.
@@ -17,10 +17,10 @@ I will be making a number of assumptions in this article regarding the setup of 
 5. Ownership for unprivileged LXC access of the _backups_ mountpoint are set with `chown -R 100000:100000 /media/backups/` Why 100000? Unprivileged LXC containers map UID 0 (root inside container) to UID 100000 on the host. This allows root in PBS to write to the directory.
 6. You know your way around basic networking.
 
-# Caveats
+## Caveats
 While this setup is reasonably safe, there's some things worth mentioning. Having the backups on the same server as the Proxmox install means that when there's a fire, flood or whatever else that can physically destroy the server, you lose everything. The Proxmox install and the backups. It's always smart to have off-site backups. This article will **not** be covering that. That being said, having Proxmox on a different drive than the backups means that if the Proxmox drive fails, you still have the backups. If the backups drive fails, you still have Proxmox and can redo the backups. If both drives fail at the same time, which is unlikely, you lose all data.
 
-# Installing PBS
+## Installing PBS
 To install PBS, we will be using a _Helper Script_. This script will automate the install. 
 
 {{< warning >}}
@@ -56,7 +56,7 @@ If you cannot seem to log in with your credentials, make sure the **Realm** is s
 
 You'll be greeted with a nag message about _No valid subscription_. This can be safely ignored. For now we won't touch this interface and instead go back to the _Proxmox VE_ browser tab to continue.
 
-# Adding Storage Mount Point to the LXC
+## Adding Storage Mount Point to the LXC 
 In order for PBS to be able to access the `/media/backups` mount point, within _Proxmox VE_, we need to go back to the **Shell**. We get there by clicking **Datacenter** in the left menu and then in the secondary menu clicking on **Shell**. Here we'll stop the PBS container, add the mountpoint to the configuration file of the container and then restart it. 
 
 1. Stop the container by issueing the following: `pct stop <container id>`, where container ID in my case would be `116`. (I'll be using this from here on in, substitute all `116` mentions with your container's ID!)
@@ -74,7 +74,7 @@ To fix permission issues, go to the Proxmox VE Shell and issue `chown -R 100000:
 
 We can remove the test file we just created with `rm /backups/test`.
 
-# Create Datastore
+## Create Datastore
 In order for PBS to be able to run backups, we need to set the _Datastore_. On the PBS web UI, in the left sidebar, navigate to **Datastore** all the way at the bottom and click **Add Datastore**. A popup will, well, pop up. Here fill out the following fields:
 
 - **Name**: `backups` (or any name you prefer)
@@ -87,7 +87,7 @@ You can set the _GC Schedule_ (Garbage Collector Schedule) and the _Prune Schedu
 Before you continue, make sure you have the right directory set. After the software is done setting up the Datastore, you'll be taken to the _Datastores summary_ page. Here your datastore will show up with a blue half moon line over it. Make sure the size of the datastore matches the size of your backup drive. If this is not the case, you may have made a typo and the system will have created a new directory within the LXC container. This is **not** what we want.
 {{< /warning >}}
 
-# Create Backup User
+## Create Backup User
 Next up we're going to create a user that will run the backups. We're doing this so the backups are not being run by the root user. The root user has far too many permissions and could wipe out the PBS if something goes wrong. With setting up a user with fewer permissions, we can make sure only certain intentional actions will be taken.
 
 On the PBS web UI, in the left menu, go to **Configuration** → **Access Control**. Here go to the **User Management** tab (it does so by default). Here we can set up our new user:
@@ -104,7 +104,7 @@ Our user has been created. We now will need to give him some privileges. In the 
 
 Now all we need to do is get the _Certificate Fingerprint_, which we need for the next section. In the left menu, head over to **Dashboard**. Here click on the button **Show Fingerprint**. Copy this and close the popup.
 
-# Add PBS to Proxmox VE
+## Add PBS to Proxmox VE
 Open the Proxmox VE web UI. In the left menu, navigate to **Datacenter**.  In the secondary menu click on **Storage**. In the top menu click **Add** **Proxmox Backup Server**. A new popup appears where we need to input the following:
 
 1. **ID**: `backups` (This is just a name. You can choose any you like).
@@ -120,7 +120,7 @@ You can also set up encryption for the backups under the third tab **Encryption*
 
 Click **Add**. PBS has now been added to Proxmox.
 
-# Create Backup Schedule
+## Create Backup Schedule
 We'll want the backups to run on their own without needing user interaction... so let's set that up now. On the Proxmox VE web UI still, in the left menu click on **Datacenter**. In the secondary menu click on **Backup**. In the top menu click **Add**. We're greeted by another popup. There are several fields here, but we only need to fill out a few, namely:
 
 1. **Storage**: `backups` (Or whatever name you used as ID in the previous section).
@@ -134,7 +134,7 @@ You can also include the PBS container in the backups as well!
 
 We're basically done now, but let's verify it all works.
 
-# Verifying the Setup
+## Verifying the Setup
 Within the Proxmox VE web UI, in the left menu click on **Datacenter**. In the secondary menu click on **Backup**. Next highlight our PBS backup and in the top menu click **Run now** and click **Yes** on the popup. You can see what is going on by double clicking the running task named _Backup Job_ in the bottom pane of the web UI labeled **Tasks**. This will bring up a popup that shows the backup in progress. When it's done, it'll end with _Task OK_ is all went well.
 
 Let's now move over to the PBS web UI and see if it shows the backups. In the left menu navigate to **Datastores** and click **backups** (or whatever you named your datastore). In the top menu click **Content**. A list of backed up containers and virtual machines should show up here.
@@ -145,7 +145,7 @@ When your scheduled backups have ran, you should also check if that went without
 Some other things to consider checking are the _Prune & GC Jobs_. These are shown when clicking that button in the top menu. You should also check if the backups are working as intended and if you can restore files individually and even if you can restore complete VMs and container. This is very much out of scope of this article, though.
 {{< /info >}}
 
-# Final Notes
+## Final Notes
 Not everything is covered in this article and many more things can be set up, like email alerts, garbage collection and prune jobs and their frequency. Extra things like removing the nag message about the repositories when logging in and much, much more.
 
 You may also have noticed none of this is backing up Proxmox itself at all, which is true. At the time of writing backing up Proxmox like a container isn't supported by PBS. It's on the roadmap though, so fingers crossed. At a later date I'll share my current solution to this problem.
