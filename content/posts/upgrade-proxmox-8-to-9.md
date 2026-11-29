@@ -1,7 +1,6 @@
 ---
 title: "Upgrading Proxmox VE From 8 To 9"
 date: 2026-02-23T12:04:12+01:00
-author: "Joris"
 draft: false
 tags: ["proxmox", "homelab", "tutorial"]
 ---

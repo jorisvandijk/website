@@ -1,7 +1,6 @@
 ---
 title: "Resolved: HTTPS for a Local-Only Homelab"
 date: 2026-09-03T22:28:02+02:00
-author: "Joris"
 draft: false
 tags: ["homelab", "tutorial", "encryption"] 
 ---

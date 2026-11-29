@@ -1,7 +1,6 @@
 ---
 title: "Dust Jacket"
 date: 2026-07-26T21:05:59+02:00
-author: "Joris"
 draft: false
 tags: ["ai", "reading", "tutorial"]
 ---

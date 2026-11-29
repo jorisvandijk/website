@@ -1,7 +1,6 @@
 ---
 title: "Slash"
 date: 2025-08-17T21:57:54+02:00
-author: "Joris"
 draft: false
 tags: ["babble", "meta"]
 ---

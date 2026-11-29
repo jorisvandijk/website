@@ -1,7 +1,6 @@
 ---
 title: "External Drive As LXC Data Directory"
 date: 2025-07-19T10:55:57+02:00
-author: "Joris"
 draft: false
 tags: ["proxmox", "tutorial", "homelab"]
 ---

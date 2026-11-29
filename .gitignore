@@ -1,5 +1,7 @@
 /public
+/resources
 **/_drafts
+.hugo_build.lock
 # macOS
 .DS_Store
 .AppleDouble
@@ -7,4 +9,3 @@
 ._*
 .Spotlight-V100
 .Trashes
-.hugo_build.lock

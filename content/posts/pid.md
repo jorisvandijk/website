@@ -1,7 +1,6 @@
 ---
 title: "Pi'd"
 date: 2026-08-25T13:33:45+02:00
-author: "Joris"
 draft: false
 tags: ["hardware", "babble", "emulation"]
 ---

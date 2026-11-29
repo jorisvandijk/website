@@ -1,7 +1,6 @@
 ---
 title: "Secondary Blog"
 date: 2025-08-01T19:57:45+02:00
-author: "Joris"
 draft: false
 tags: ["babble", "meta"]
 ---

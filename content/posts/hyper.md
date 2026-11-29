@@ -1,7 +1,6 @@
 ---
 title: "Hyper"
 date: 2026-07-09T13:46:41+02:00
-author: "Joris"
 draft: false
 tags: ["macOS", "linux", "tutorial", "keyboard"]
 ---

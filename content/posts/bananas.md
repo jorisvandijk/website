@@ -1,7 +1,6 @@
 ---
 title: "Bananas"
 date: 2026-07-22T13:44:26+02:00
-author: "Joris"
 draft: false
 tags: ["babble", "silly"]
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Contained"
 date: 2026-09-05T21:20:27+02:00
-author: "Joris"
 draft: false
 tags: ["homelab", "proxmox", "tutorial"] 
 ---

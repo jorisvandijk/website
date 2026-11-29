@@ -1,7 +1,6 @@
 ---
 title: "Cover Images"
 date: 2025-11-05T14:01:26+01:00
-author: "Joris"
 draft: false
 tags: ["babble", "meta"]
 ---

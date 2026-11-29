@@ -1,7 +1,6 @@
 ---
 title: "Change Directory, List"
 date: 2026-06-24T13:50:26+02:00
-author: "Joris"
 draft: false
 tags: ["shell", "tutorial"]
 ---

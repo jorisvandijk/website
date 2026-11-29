@@ -1,7 +1,6 @@
 ---
 title: "Untumble"
 date: 2026-08-31T21:57:11+02:00
-author: "Joris"
 draft: false
 tags: ["babble", "tutorial", "browser", "minimalism"]
 ---

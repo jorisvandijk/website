@@ -1,7 +1,6 @@
 ---
 title: "Code"
 date: 2025-08-13T18:43:50+02:00
-author: "Joris"
 draft: false
 tags: ["ai", "programming", "babble"]
 ---

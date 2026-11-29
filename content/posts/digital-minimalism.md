@@ -1,7 +1,6 @@
 ---
 title: "(Digital) Minimalism"
 date: 2026-06-17T16:27:56+02:00
-author: "Joris"
 draft: false
 tags: ["consumerism", "minimalism", "babble"]
 ---

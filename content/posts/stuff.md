@@ -1,7 +1,6 @@
 ---
 title: "Stuff"
 date: 2025-12-19T01:41:14+01:00
-author: "Joris"
 draft: false
 tags: ["babble", "minimalism", "consumerism"]
 ---

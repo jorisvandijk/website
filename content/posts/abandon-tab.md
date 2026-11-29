@@ -1,7 +1,6 @@
 ---
 title: "Abandon Tab"
 date: 2026-10-14T15:03:03+02:00
-author: "Joris"
 draft: false
 tags: ["macOS","quickie", "tutorial"] 
 ---

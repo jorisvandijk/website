@@ -1,7 +1,6 @@
 ---
 title: "Don't Buy The Thing"
 date: 2026-03-18T22:24:35+01:00
-author: "Joris"
 draft: false
 tags: ["babble", "consumerism", "minimalism"]
 ---

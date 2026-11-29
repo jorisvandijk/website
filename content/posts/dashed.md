@@ -1,7 +1,6 @@
 ---
 title: "Dashed"
 date: 2026-09-02T16:56:31+02:00
-author: "Joris"
 draft: false
 tags: ["babble", "ai", "writing", "meta"] 
 ---

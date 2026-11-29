@@ -1,7 +1,6 @@
 ---
 title: "Desktop-like Server"
 date: 2025-12-18T00:58:01+01:00
-author: "Joris"
 draft: false
 tags: ["hardware", "homelab", "tutorial"]
 ---

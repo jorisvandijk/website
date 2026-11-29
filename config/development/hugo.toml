@@ -1,0 +1,4 @@
+# Only for `hugo server` on Joris's Mac: use the local Levee checkout instead of the version
+# pinned in go.mod, so theme changes show up live.
+[module]
+  replacements = "github.com/jorisvandijk/levee -> /Users/joris/Git/levee"

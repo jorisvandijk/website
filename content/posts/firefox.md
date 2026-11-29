@@ -1,7 +1,6 @@
 ---
 title: "Firefox"
 date: 2026-05-26T23:13:21+02:00
-author: "Joris"
 draft: false
 tags: ["macOS", "browser", "tutorial", "privacy"]
 ---

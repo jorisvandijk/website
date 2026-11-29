@@ -1,7 +1,6 @@
 ---
 title: "Proxmox Backup Server"
 date: 2025-12-03T19:48:47+01:00
-author: "Joris"
 draft: false
 tags: ["proxmox", "tutorial", "homelab", "backup"]
 ---

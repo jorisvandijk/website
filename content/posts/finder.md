@@ -1,7 +1,6 @@
 ---
 title: "Finder"
 date: 2026-05-07T15:46:16+02:00
-author: "Joris"
 draft: false
 tags: ["macOS", "tutorial"]
 ---

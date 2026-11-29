@@ -1,104 +1,60 @@
-baseURL = 'https://jorisvandijk.com/'
+# jorisvandijk.com, on the Levee theme (github.com/jorisvandijk/levee, a Hugo Module).
+baseURL = "https://jorisvandijk.com/"
+locale = "en-US"
+title = "Jorisvandijk.com"
+mainSections = ["posts", "microblog", "photos"]
 
-locale = 'en-us'
-title = 'Jorisvandijk.com'
-theme = 'PaperMod'
+[pagination]
+  pagerSize = 10
 
-# PaperMod configuration
-[params]
-  ShowSearchPage = true
-  hideAuthor = true
-  ShowCodeCopyButtons = true
-  ShowReadingTime = true
-  ShowShareButtons = false
-  ShowPostNavLinks = true
-  ShowBreadCrumbs = false
-  ShowToc = true
-  mainSections = ['posts']
-  emDashURL = "/posts/dashed"
-
-  [params.author]
-  name = "Joris"
-  email = "joris@jorisvandijk.com"
-
-  # Favicon configuration
-  [params.assets]
-    favicon = "favicon.ico"
-    favicon16x16 = "favicon-16x16.png"
-    favicon32x32 = "favicon-32x32.png"
-    apple_touch_icon = "apple-touch-icon.png"
-  
-  # Custom CSS will be automatically included
-  # assets.customCSS = ['css/custom.css']
-
-  [params.homeInfoParams]
-  Title = "echo ${core_dump} > /www/blog"
-  Content = "Self-hosting on my homelab. Scripting in the terminal. Breaking things and fixing them.  Add some personal babble and that pretty much sums up this place. I'm [Joris](/joris). This is my blog. Hi."
-
-#   [[params.socialIcons]]
-#   name = "github"
-#   url = "https://github.com/jorisvandijk"
-# 
-#   [[params.socialIcons]]
-#   name = "gitlab"
-#   url = "https://gitlab.com/jorisvandijk"
-# 
-#   [[params.socialIcons]]
-#   name = "codeberg"
-#   url = "https://codeberg.org/jorisvandijk"
-#
-#   [[params.socialIcons]]
-#   name = "microblog-pen"
-#   title = "Microblog"
-#   url = "/microblog/"
-# 
-#   [[params.socialIcons]]
-#   name = "contact"
-#   url = "/joris/"
-# 
-#   [[params.socialIcons]]
-#   name = "rss"
-#   url = "/feeds/"
-  
-# Pagination
-paginate = 10
-paginatePath = "page"
-
-# Menu
-[menu]
-  [[menu.main]]
-    identifier = "home"
-    name = "Home"
-    url = "/"
-    weight = 10
-  [[menu.main]]
-    identifier = "tags"
-    name = "Tags"
-    url = "/tags/"
-    weight = 20
-  [[menu.main]]
-    identifier = "search"
-    name = "Search"
-    url = "/search/"
-    weight = 30
-  [[menu.main]]
-    identifier = "rss"
-    name = "RSS"
-    url = "/feeds/"
-    weight = 40
-
-    
 [taxonomies]
   tag = "tags"
-  
-# Enable search index
-[outputs]
-  home = ["HTML", "RSS", "JSON"]
 
-# Styling of codeblocks
+[params]
+  intro = """Homelabbing, terminals, security, personal babble and more. I'm Joris, welcome to my internet home."""
+
+  [params.about]
+    label = "About me"
+    url = "/joris/"
+
+  [params.levee]
+    # Hero quotes from data/quotes.toml 
+    heroQuotes = false
+
+  [params.levee.festive.christmas]
+    enabled = true
+    from = "12-01"
+    to = "12-31"
+
+  [params.levee.festive.easter]
+    enabled = true
+    from = "03-21"
+    to = "04-05"
+
+[menus]
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/"
+    weight = 1
+    [menus.main.params]
+      sections = ["posts", "tags"]
+  [[menus.main]]
+    name = "Microblog"
+    pageRef = "/microblog"
+    weight = 2
+  [[menus.main]]
+    name = "Colophon"
+    pageRef = "/colophon"
+    weight = 4
+  [[menus.main]]
+    name = "Links"
+    pageRef = "/links"
+    weight = 5
+
+# Levee's own markup settings only apply when the site merges them in.
 [markup]
-  [markup.highlight]
-    lineNos = true
-    codeFences = true
-    guessSyntax = true
-    noClasses = false 
+  _merge = "deep"
+
+[module]
+  [[module.imports]]
+    path = "github.com/jorisvandijk/levee"

@@ -1,7 +1,6 @@
 ---
 title: "I Love Writing Tutorials"
 date: 2025-12-04T15:34:19+01:00
-author: "Joris"
 draft: false
 tags: ["babble", "writing", "meta"]
 ---

@@ -1,12 +1,8 @@
 ---
 title: "Hello World"
 date: 2025-07-17T20:59:15+02:00
-author: "Joris"
 draft: false
 tags: ["babble", "hugo", "meta"]
-cover:
-  image: "/img/ohno.gif"
-  alt: "Oh no!"
 ---
 
 And once again a new *Hello World* post is born. This is the umpteenth iteration of this website, as I cannot seem to stop wanting to change things up. I like trying out new ideas. Sometimes they lead somewhere, mostly they don't. 

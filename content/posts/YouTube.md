@@ -1,7 +1,6 @@
 ---
 title: "YouTube"
 date: 2025-11-28T02:31:05+01:00
-author: "Joris"
 draft: false
 tags: ["babble"]
 ---

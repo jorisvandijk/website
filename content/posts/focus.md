@@ -1,7 +1,6 @@
 ---
 title: "Focus"
 date: 2025-09-25T21:43:50+02:00
-author: "Joris"
 draft: false
 tags: ["babble"]
 ---

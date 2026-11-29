@@ -1,7 +1,6 @@
 ---
 title: "Em Dash"
 date: 2026-05-29T23:03:02+02:00
-author: "Joris"
 draft: false
 tags: ["babble", "ai", "writing"]
 ---

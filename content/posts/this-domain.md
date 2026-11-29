@@ -1,7 +1,6 @@
 ---
 title: "This Domain"
 date: 2026-05-27T21:01:14+02:00
-author: "Joris"
 draft: false
 tags: ["babble", "meta"]
 ---

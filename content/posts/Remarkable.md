@@ -1,7 +1,6 @@
 ---
 title: "Remarkable"
 date: 2026-08-30T08:50:20+02:00
-author: "Joris"
 draft: false
 tags: ["hardware", "tutorial"]
 ---

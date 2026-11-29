@@ -1,7 +1,6 @@
 ---
 title: "Terminal Abbreviations"
 date: 2026-03-03T11:11:21+01:00
-author: "Joris"
 draft: false
 tags: ["linux", "shell", "tutorial"]
 ---

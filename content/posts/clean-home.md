@@ -1,7 +1,6 @@
 ---
 title: "Clean $HOME, Clean Mind"
 date: 2026-07-05T17:31:27+02:00
-author: "Joris"
 draft: false
 tags: ["macOS", "shell", "tutorial", "linux", "script"]
 ---

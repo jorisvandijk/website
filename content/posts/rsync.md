@@ -1,7 +1,6 @@
 ---
 title: "Rsync"
 date: 2026-04-12T17:04:44+02:00
-author: "Joris"
 draft: false
 tags: ["linux", "quickie", "tutorial"]
 ---

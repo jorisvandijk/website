@@ -1,7 +1,6 @@
 ---
 title: "Control Fn"
 date: 2026-07-17T00:28:17+02:00
-author: "Joris"
 draft: false
 tags: ["macOS", "quickie", "tutorial", "keyboard"]
 ---
