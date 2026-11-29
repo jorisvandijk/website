@@ -9,7 +9,7 @@ I've [mentioned](/posts/hugo-hosts-lessons/#github) before that I have my websit
 
 Four is a lot, but you might think that at least having a second one is not such a bad idea—and you'd be right. The process is super simple and short. No reason not to do it. I'll walk through the process assuming we're starting with nothing. This is a new repository you're going to set up.
 
-# The setup
+## The setup
 The first step is to go to all your Git providers and create a new repository. We'll use this website's repository as an example. My username across almost all the hosts—darn that user on Bitbucket—is jorisvandijk, so substitute that for your own username where applicable. The repository is, unsurprisingly, called `website`. How original.
 
 ## In your browser
@@ -34,7 +34,7 @@ Here, we need to initialize a Git repository. Oh yeah, I am assuming you already
 git init
 ```
 
-Next up is adding a remote. Now you'll have to pick which of the Git hosts you want to name as your primary one. I went with Bitbucket for mine as I really like the user interface they have. Bitbucket does not have a public facing overview like GitLab or any of the others do, but I don't think that matters all that much, as the content will be availible to the public on all other platforms anyway. 
+Next up is adding a remote. Now you'll have to pick which of the Git hosts you want to name as your primary one. I went with Bitbucket for mine as I really like the user interface they have. Bitbucket does not have a public facing overview like GitLab or any of the others do, but I don't think that matters all that much, as the content will be available to the public on all other platforms anyway. 
 
 {{< info >}}
 This process assumes you've set up SSH for all your Git repositories. If you have not, you'll need to substitute `git@bitbucket.org:` (note the colon there), for `https://bitbucket.org/` (note the forward slash here) in all the commands below. Obviously, change it to _your_ Git host's address. I would however suggest setting up SSH, as it's, in my opinion, far more pleasant to work with than HTTPS.
@@ -86,7 +86,7 @@ git push -u origin main
 
 Once the command is done running, it's time to check if all repositories got the README.md file. Open your browser and visit the repositories on all your Git hosts to make sure everything works. 
 
-# Future workflow
+## Future workflow
 Now that everything is set up, you may be wondering "How do I use this setup when I want to do another push?" Fortunately, you do not have to learn anything new. It's the normal `git add .`, `git commit -m "your message"` and `git push` process. This will now push to all repositories.
 
 [^1]:[GitHub](https://github.com/jorisvandijk)
