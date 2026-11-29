@@ -28,7 +28,7 @@ mainSections = ["posts", "microblog", "photos"]
 
   [params.levee.festive.easter]
     enabled = true
-    from = "03-21"
+    from = "03-01"
     to = "04-05"
 
 [menus]
