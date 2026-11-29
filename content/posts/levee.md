@@ -17,4 +17,6 @@ As I got more and more annoyed by the fiddling with this damn scrolling menu, I 
 
 Somewhere around midnight I decided. I want a 90s inspired website. I had a decent starting point with the two-pane setup, I just needed to get some period accurate vibe going—albeit slightly modernized and _Jorified_. What you're seeing now is obviously what I landed on, though I hear a Hugo theme is never done, so we'll see where it leads to.
 
+Wanna find out more about this website, have a look at this [dedicated page](/site) about it.
+
 
