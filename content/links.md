@@ -66,4 +66,31 @@ They call the internet a web and it is. So these links are like silk threads to 
     { name = "mtwb.blog", url = "https://mtwb.blog" },
     { name = "onio.club", url = "https://onio.club/" },
   ]
+
+[[params.sections]]
+  type = "text"
+  heading = "88x31"
+  text = """
+Wanna trade buttons? Feel free to grab mine. Shoot me [a message](/joris/#contact) if you do, so I can add yours here too.
+"""
+
+  buttons = [
+    { src = "/jorisvandijk-8831.gif", name = "Jorisvandijk.com", url = "https://jorisvandijk.com/" },
+   ]
+
+# Every image in static/8831 shows up as a button. Link one by adding it below.
+[[params.sections]]
+  type = "buttons"
+  folder = "8831"
+  buttons = [
+    { file = "cobbland-8831.jpg", name = "cobb.land", url = "https://cobb.land/" },
+    { file = "lmnt-animated.gif", name = "lmnt.me", url = "https://lmnt.me/" },
+    { file = "dark-potion-button.webp", name = "darkpotionstudios.com", url = "https://darkpotionstudios.com" },
+    { file = "rhyswynne.gif", name = "Rhys Wynne", url = "https://www.rhyswynne.co.uk/" },
+    { file = "joelchronopfp.png", name = "joelchrono.xyz", url = "https://joelchrono.xyz/" },
+    { file = "renkotsuban.webp", name = "Midnight Reading", url = "https://renkotsuban.com/" },
+    { file = "pgbutton.gif", name = "Pink Gallica", url = "https://pinkgallica.com/" },
+    { file = "oniobutton2.gif", name = "onio.club", url = "https://onio.club/" },
+    # { file = "", name = "", url = "" },
+  ]
 +++
