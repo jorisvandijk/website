@@ -12,8 +12,6 @@ aliases = ["/feeds/"]
   type = "text"
   text = """
 This homepage was made with [Hugo](https://gohugo.io) and uses a custom theme called _Levee_, which is a play on my last name. It is heavily inspired by the nineties—the best era there ever was.
-
-![88x31](/img/jorisvandijk_com-88x31.gif)
 """
   button = { name = "About site", url = "/site/" }
 
