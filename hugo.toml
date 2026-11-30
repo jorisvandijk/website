@@ -17,9 +17,64 @@ mainSections = ["posts", "microblog", "photos"]
     label = "About me"
     url = "/joris/"
 
+  # Levee theme settings. Every value is listed so it can be changed here.
   [params.levee]
-    # Hero quotes from data/quotes.toml 
+    breakpoint = "60rem"
+    dateFormat = "2 Jan 2006"
+    dateFormatTitle = "2 January 2006"
+    blogSection = "posts"
+    microblogSection = "microblog"
+    microblogPagerSize = 50
+    # Hero quotes from data/quotes.toml
     heroQuotes = false
+
+  [params.levee.icons]
+    ico = "favicon.ico"
+    apple = "apple-touch-icon.png"
+
+  # Text the theme shows. %d, %s are filled in by the theme; keep them.
+  [params.levee.labels]
+    email = "Email"
+    blog = "Blog"
+    latestMicroblog = "Latest Microblog"
+    mainMenu = "Main"
+    menu = "Menu"
+    close = "Close"
+    more = "More"
+    menuTop = "Back to top"
+    onThisPage = "On this page"
+    theme = "Theme"
+    dark = "Dark"
+    light = "Light"
+    morePages = "More pages"
+    older = "Older"
+    newer = "Newer"
+    top = "Top"
+    readIt = "Read it"
+    readingTime = "%d min read"
+    permalink = "Permalink"
+    linkCopied = "Link copied"
+    copyCode = "Copy"
+    codeCopied = "Copied"
+    info = "Info"
+    note = "Note"
+    warning = "Warning"
+    posts = "posts"
+    words = "words"
+    toRead = "to read"
+    hours = "%sh"
+    minutes = "%sm"
+    webringPrevious = "%s webring, previous site"
+    webringNext = "%s webring, next site"
+    webringRandom = "%s webring, random site"
+    feedDescription = "Recent posts on %s"
+    notFound = "Not found"
+    notFoundText = "There is no page at this address."
+    backHome = "Back to the blog"
+
+  [params.levee.labels.flags]
+    nl = "Dutch flag"
+    be = "Belgian flag"
 
   [params.levee.festive.christmas]
     enabled = true
