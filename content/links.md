@@ -58,15 +58,6 @@ They call the internet a web and it is. So these links are like silk threads to 
     },
   ]
 
-  [[params.sections]]
-  type = "links"
-  heading = "Indieweb"
-  inline = true
-  links = [
-    { name = "mtwb.blog", url = "https://mtwb.blog" },
-    { name = "onio.club", url = "https://onio.club/" },
-  ]
-
 [[params.sections]]
   type = "text"
   heading = "88x31"
