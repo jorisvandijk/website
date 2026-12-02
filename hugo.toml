@@ -10,6 +10,10 @@ mainSections = ["posts", "microblog", "photos"]
 [taxonomies]
   tag = "tags"
 
+# Pages in content/pages/ are served from the site root: pages/links.md is /links/.
+[permalinks.page]
+  pages = "/:contentbasename/"
+
 [params]
   intro = """Homelabbing, terminals, security, personal babble and more. I'm Joris, welcome to my internet home."""
 
@@ -98,12 +102,16 @@ mainSections = ["posts", "microblog", "photos"]
     pageRef = "/microblog"
     weight = 2
   [[menus.main]]
+    name = "Curiorama"
+    pageRef = "/pages/curiorama"
+    weight = 3
+  [[menus.main]]
     name = "Colophon"
-    pageRef = "/colophon"
+    pageRef = "/pages/colophon"
     weight = 4
   [[menus.main]]
     name = "Links"
-    pageRef = "/links"
+    pageRef = "/pages/links"
     weight = 5
 
 # Levee's own markup settings only apply when the site merges them in.

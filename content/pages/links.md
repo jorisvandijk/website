@@ -56,6 +56,13 @@ They call the internet a web and it is. So these links are like silk threads to 
       next = "https://baccyflap.com/noai/?nxt&s=jvd",
       random = "https://baccyflap.com/noai/?rnd"
     },
+    {
+      name = "Static Quest",
+      url = "https://static.quest/",
+      prev = "https://static.quest/previous?host=jorisvandijk.com",
+      next = "https://static.quest/next?host=jorisvandijk.com",
+      random = "https://static.quest/random",
+    },
   ]
 
 [[params.sections]]
