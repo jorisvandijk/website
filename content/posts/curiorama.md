@@ -1,7 +1,7 @@
 ---
 title: "Curiorama"
 date: 2026-12-02T16:49:44+01:00
-draft: true
+draft: false
 tags: ["meta"] 
 ---
 
