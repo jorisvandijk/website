@@ -81,6 +81,11 @@ The 1950's dark post-apocalyptic and retro-futuristic world set in the 22nd cent
 
 Still, it was the same dark world and I was happy to be able to live in it for a little longer.
 
+### Grand Theft Auto
+![Grand Theft Auto](/img/gta.png)
+
+This is one of those games that was more fun than it had any right to be. Stealing cars, doing missions, driving over people and leaving a smear on the pavement. Great fun. Also already dated graphically on launch. Still, both [Grand Theft Auto](https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)) and GTA 2 I played the hell out of. Years later on the Play Station I also loved San Andreas, but apart from these three I have not played any others. It's one of those franchises that went on without me, I suppose.
+
 ### Future Cop: LAPD
 ![Future Cop: LAPD](/img/futurecop.jpg)
 
