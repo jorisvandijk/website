@@ -31,6 +31,12 @@ mainSections = ["posts", "microblog", "photos"]
     microblogPagerSize = 50
     # Hero quotes from data/quotes.toml
     heroQuotes = false
+    # Profile links for rel="me" in the head (IndieAuth sign-in)
+    me = [
+      "https://github.com/jorisvandijk",
+      "https://gitlab.com/jorisvandijk",
+      "https://codeberg.org/jorisvandijk",
+    ]
 
   [params.levee.icons]
     ico = "favicon.ico"
