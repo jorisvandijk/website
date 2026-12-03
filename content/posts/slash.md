@@ -2,7 +2,7 @@
 title: "Slash"
 date: 2025-08-17T21:57:54+02:00
 draft: false
-tags: ["babble", "meta"]
+tags: ["babble", "meta", "indieweb"]
 ---
 
 {{< note >}}
