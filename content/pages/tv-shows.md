@@ -20,7 +20,6 @@ Obviously according to me. This list is liable to change, because that's what ha
 - Avatar
 - Battlestar Galactica
 - Better Off Ted
-- Breaking Bad
 - Star Trek: Voyager
 - The Expanse
 - The Shield 
