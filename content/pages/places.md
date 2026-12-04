@@ -8,7 +8,7 @@ draft: false
 
 This map shows where I have been! Any country that is colored is a place I have visited. 
 
-There are limitations with this map. For example, I have not been to Hawaii, but as it's part of the US, and I have been there, it is highlighted. Same for the United Kingdom. I have been to Scotland and England, but not to Wales. Still, it is an indication and a testament to how little I have seen of this world. I should really travel more.
+There are limitations with this map. For example, I have not been to Hawaii, but since I've been to the US, it's also highlighted. Same for the United Kingdom. I have been to Scotland and England, but not to Wales. Still, it is an indication and a testament to how little I have seen of this world. I should really travel more.
 
 {{< worldmap >}}
 - Austria
