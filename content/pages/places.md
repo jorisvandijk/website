@@ -6,7 +6,7 @@ date: 2026-12-03
 draft: false
 ---
 
-These are, in my opinion, the best places to be. Are they all places I've been? Yes! How can I state you should be somewhere if I haven't been? I cannot rank these, though I'll try
+These are, in my opinion, the best places to be. Are they all places I've been? Yes! How can I state you should be somewhere if I haven't been? I cannot rank these, though I'll try.
 
 ## This place on earth 
 1. **Italy** Let's be real. They have the greatest food, the pretties country side, the best weather. I've been here so many times I should be a honorary citizen.
