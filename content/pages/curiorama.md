@@ -16,4 +16,18 @@ A place for storing other things is needed. Curiosa. Random stuff. This is that 
     { name = "Homelab", url = "/homelab/" },
     { name = "Games", url = "/games/" },
   ]
+
+[[params.sections]]
+  type = "links"
+  heading = "Listicles"
+  inline = true
+  links = [
+    { name = "Life Stack", url = "/stack/" },
+    { name = "Applications", url = "/apps/" },
+    { name = "TV Shows", url = "/tv-shows/" },
+    { name = "Movies", url = "/movies/" },
+    { name = "Drinks", url = "/drinks/" },
+    { name = "Places", url = "/places/" },
+    { name = "Tattoos and piercings", url = "/tattoo/" },
+  ]
 +++
