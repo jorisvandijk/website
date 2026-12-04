@@ -10,11 +10,20 @@ A place for storing other things is needed. Curiosa. Random stuff. This is that 
 
 [[params.sections]]
   type = "links"
-  heading = "Random"
+  heading = "My stuff"
   inline = true
   links = [
     { name = "Homelab", url = "/homelab/" },
-    { name = "Games", url = "/games/" },
+    { name = "Life Stack", url = "/stack/" },
+    { name = "Applications", url = "/apps/" },
+  ]
+
+[[params.sections]]
+  type = "links"
+  heading = "Interactive"
+  inline = true
+  links = [
+    { name = "Places", url = "/places/" },
   ]
 
 [[params.sections]]
@@ -22,12 +31,10 @@ A place for storing other things is needed. Curiosa. Random stuff. This is that 
   heading = "Listicles"
   inline = true
   links = [
-    { name = "Life Stack", url = "/stack/" },
-    { name = "Applications", url = "/apps/" },
+    { name = "Games", url = "/games/" },
     { name = "TV Shows", url = "/tv-shows/" },
     { name = "Movies", url = "/movies/" },
     { name = "Drinks", url = "/drinks/" },
-    { name = "Places", url = "/places/" },
     { name = "Tattoos and piercings", url = "/tattoo/" },
   ]
 +++
