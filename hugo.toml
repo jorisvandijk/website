@@ -81,6 +81,17 @@ mainSections = ["posts", "microblog", "photos"]
     notFound = "Not found"
     notFoundText = "There is no page at this address."
     backHome = "Back to the blog"
+    worldmap = "World map"
+    worldmapOpen = "Open interactive map"
+
+  [params.levee.labels.regions]
+    world = "World"
+    europe = "Europe"
+    northAmerica = "North America"
+    southAmerica = "South America"
+    africa = "Africa"
+    asia = "Asia"
+    oceania = "Oceania"
 
   [params.levee.labels.flags]
     nl = "Dutch flag"

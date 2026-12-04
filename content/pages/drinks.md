@@ -13,19 +13,19 @@ What's your favorite beverage? Well, I don't really know. There are a lot of dri
 1. Ginger beer
 2. Cappuccino 
 3. Espresso
-4. Drip coffee
-5. Chocolate milkshake
-6. Whisk(e)y/Bourbon
-7. Hot chocolate milk
-8. Freshly squeezed orange juice 
-9. Carbonated water
+4. Chocolate milkshake
+5. Whisk(e)y/Bourbon
+6. Hot chocolate milk
+7. Freshly squeezed orange juice 
+8. Carbonated water
+9. Specialty beer
 10. Tea
-11. Specialty beer
-12. Wine
-13. Beer
-14. Ice tea
+11. Wine
+12. Beer
+13. Ice tea
+14. Drip coffee
 15. Water
 16. Milk
 17. Soda
 
-This list is not quite right I think... It is missing loads of drinks. If you have a suggestion, let me know and I'll break my brain trying to add it. 
+This list is not quite right I think... It is hard to order such a diverse number of drinks. If you have a suggestion, let me know and I'll break my brain trying to add it. 

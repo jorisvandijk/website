@@ -34,7 +34,7 @@ I touched on some of the other systems I own before. I'll not get into them too 
 Entertainment is all its shapes and sized. These are the devices I veg out with.
 
 ### Watching content
-Boring as hell, but I have a display in the form of a TV. I can't be arsed to find the model number. I do not connect it to the internet, because when I did it called home to some Chinese IP about 250 times an hour. I bought a soundbar with it. I connected an Android device to it I use to stream mu stuff. I do not have it logged into Google.
+Boring as hell, but I have a display in the form of a TV. I can't be arsed to find the model number. I do not connect it to the internet, because when I did it called home to some Chinese IP about 250 times an hour. I bought a soundbar with it. I connected an Android device to it I use to stream my stuff. I do not have it logged into Google.
 
 - Samsung TV (without internet access)
 - Samsung soundbar
