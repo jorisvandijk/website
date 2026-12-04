@@ -90,6 +90,8 @@ Wanna trade buttons? Feel free to grab mine. Shoot me [a message](/joris/#contac
     { file = "pgbutton.gif", name = "Pink Gallica", url = "https://pinkgallica.com/" },
     { file = "oniobutton2.gif", name = "onio.club", url = "https://onio.club/" },
     { file = "robophobia_button.gif", name = "Robophobia", url = "https://robophobia.org/" },
+    { file = "schafe-sind-bessere-rasenmaher.gif", name = "Schafe sind bessere Rasenmäher", url = "https://schafe-sind-bessere-rasenmaeher.de" },
     # { file = "", name = "", url = "" },
   ]
 +++
+
