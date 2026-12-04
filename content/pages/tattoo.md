@@ -12,3 +12,5 @@ The following is a comprehensive list of all the tattoos and piercings I have on
 - ...
 
 That is all.
+
+_This list will be kep up to date on a day-by-day schedule._
