@@ -83,10 +83,10 @@ mainSections = ["posts", "microblog", "photos"]
     backHome = "Back to the blog"
     worldmap = "World map"
     worldmapOpen = "Open interactive map"
-    projectPage = "Project page"
-    appcardLicense = "Licence"
-    appcardCost = "Cost"
-    appcardLogo = "Logo: %s"
+    appsProjectPage = "Project page"
+    appsLicense = "Licence"
+    appsCost = "Cost"
+    appsLogo = "Logo: %s"
 
   [params.levee.labels.regions]
     world = "World"

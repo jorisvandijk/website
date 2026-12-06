@@ -13,8 +13,9 @@ change over time, but for now this is it. If I change this list, I'll add a note
 to it.
 """
 
-# One card per app. Optional per app: logo (file next to this page), logoBy (logo credit, default
-# the name), url (Project page tag), license, cost, flavour and moves = [{ name, text }, ...].
+# One card per app; name is required. Optional per app: category (chip next to the name),
+# description (the text box), flavour (italic line), license, cost, url (Project page tab),
+# logo (file next to this page) and logoBy (logo credit, default the name).
 [[params.sections]]
 type = "apps"
 heading = "macOS"
