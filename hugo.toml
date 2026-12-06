@@ -87,7 +87,7 @@ mainSections = ["posts", "microblog", "photos"]
     appcardLicense = "Licence"
     appcardCost = "Cost"
     appcardLogo = "Logo: %s"
-    appcardsCredit = "Card fan maths after a pen by %s (MIT)."
+    appcardsCredit = "Card fan based on a CodePen by %s, MIT licence."
 
   [params.levee.labels.regions]
     world = "World"
