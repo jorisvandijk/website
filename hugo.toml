@@ -45,6 +45,7 @@ mainSections = ["posts", "microblog", "photos"]
   # Text the theme shows. %d, %s are filled in by the theme; keep them.
   [params.levee.labels]
     email = "Email"
+    discord = "Discord"
     blog = "Blog"
     latestMicroblog = "Latest Microblog"
     mainMenu = "Main"
