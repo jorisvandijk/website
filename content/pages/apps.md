@@ -8,9 +8,11 @@ layout = "sections"
 [[params.sections]]
 type = "text"
 text = """
-The following are the programs I use for basically all my computing. This list will probably \
-change over time, but for now this is it. If I change this list, I'll add a note about the update \
-to it.
+These Pokémonesque cards are a visual representation of the applications I use on my MacBook on a daily basis. \
+This used to be a simple list, but I feel this is much more interesting way of presenting the data. It adds a little \
+fun to an otherwise boring list.
+
+_Card fan based on a [CodePen](https://codepen.io/utilitybend/pen/qEOQoJe) by [utilitybend](https://codepen.io/utilitybend)._
 """
 
 # One card per app, each in its own [[params.sections.apps]] block. name is required.
@@ -25,7 +27,7 @@ folder = "apps"
 [[params.sections.apps]]
 name = "LibreWolf"
 category = "Browser"
-description = "uBlock Origin comes built in. Firefox with the telemetry taken out."
+description = "This Firefox-based browser is what I landed on after I could no longer stomach straight up Firefox."
 flavour = "A wolf that keeps quiet."
 license = "MPL-2.0"
 cost = "Free"
@@ -35,7 +37,7 @@ logo = "librewolf.svg"
 [[params.sections.apps]]
 name = "Kitty"
 category = "Terminal"
-description = "Smooth scrolling, even in huge logs. Small add-ons for diffs and images."
+description = "My terminal of choice for years at this time. It is as simple as a terminal can be."
 flavour = "Fast, and it purrs."
 license = "GPL-3.0"
 cost = "Free"
@@ -45,7 +47,7 @@ logo = "kitty.svg"
 [[params.sections.apps]]
 name = "VSCodium"
 category = "IDE"
-description = "The whole Open VSX shelf. VS Code, minus Microsoft's telemetry."
+description = "VS Code without Microsoft's telemetry. I tried many others, but I just keep coming back to this. It's the gold standard."
 flavour = "All the code, none of the snooping."
 license = "MIT"
 cost = "Free"
@@ -55,8 +57,8 @@ logo = "vscodium.svg"
 [[params.sections.apps]]
 name = "Bitwarden"
 category = "Password manager"
-description = "Logins filled in on every device. Share a secret that deletes itself."
-flavour = "One vault to keep them all."
+description = "It's just a great password manager. Works on all my devices and now even hosts my data in Europe."
+flavour = "Keep out!"
 license = "GPL-3.0"
 cost = "Free"
 url = "https://bitwarden.com"
@@ -65,26 +67,28 @@ logo = "bitwarden.svg"
 [[params.sections.apps]]
 name = "Discord"
 category = "Chat"
-description = "Drop into a call with one click. Every community in one sidebar."
-flavour = "Where the group chat lives."
+description = "Whenever I am online, I am on Discord. It's where the people are and so far, nothing better came around."
+flavour = "Blah, blah, blah."
 license = "Closed"
 cost = "Free"
 url = "https://discord.com"
+logo = "discord.svg"
 
 [[params.sections.apps]]
 name = "GIMP"
 category = "Graphics"
-description = "Stack, mask and blend away. A drawer full of effects."
+description = "I rarely need to use GIMP, but when I do I am glad it's there and I do not have to pay a monthly subscription to use it."
 flavour = "Photoshop's free cousin."
 license = "GPL-3.0"
 cost = "Free"
 url = "https://www.gimp.org"
+logo = "gimp.svg"
 
 [[params.sections.apps]]
 name = "Home Assistant"
 category = "Smart home"
-description = "Lights follow the sun on their own. Every switch in the house, one screen."
-flavour = "The house runs itself."
+description = "My home is not smart. I have security cameras and I have a couple of lights that are automated. Good app for managing this though."
+flavour = "Average Home."
 license = "Apache-2.0"
 cost = "Free"
 url = "https://www.home-assistant.io"
@@ -93,22 +97,28 @@ logo = "home-assistant.svg"
 [[params.sections.apps]]
 name = "Malum"
 category = "Window manager"
-description = "Windows snap into place. Move it all without a mouse."
-flavour = "Order out of window chaos."
+description = "Joris' personal macOS Window Manager. Still in beta."
+flavour = "Bad Apple."
+license = "MIT"
+cost = "Free"
+logoBy = "Joris van Dijk"
+logo = "malum.svg"
 
 [[params.sections.apps]]
 name = "MarkEdit"
 category = "Markdown editor"
-description = "Markdown, rendered as you type. Opens before you blink."
+description = "Markdown is the easiest way to write from the hip. This editor works well for that."
 flavour = "Plain text, done right."
 license = "MIT"
 cost = "Free"
 url = "https://github.com/MarkEdit-app/MarkEdit"
+logoBy = "MarkEdit"
+logo = "markedit.svg"
 
 [[params.sections.apps]]
 name = "MPV"
 category = "Video player"
-description = "Every format you throw at it. Bend it to your will with Lua."
+description = "This is the best video player ever made. I used to swear by VLC, but no. This is better. I have yet to find a thing to throw at it which it won't play."
 flavour = "No buttons, all movie."
 license = "GPL-2.0"
 cost = "Free"
@@ -118,52 +128,42 @@ logo = "mpv.svg"
 [[params.sections.apps]]
 name = "Apple Notes"
 category = "Notes"
-description = "Same notes on Mac and iPhone. Jot from any corner of the screen."
-flavour = "Where ideas land first."
+description = "In for a penny, in for a pound. I went Mac. This works on my laptop and my phone. It's ok. I can share stuff with the wife even."
+flavour = "Pen and paper do exist."
 license = "Closed"
 cost = "Free"
 logoBy = "Apple"
+logo = "apple-notes.svg"
 
 [[params.sections.apps]]
 name = "Apple Mail"
 category = "Email"
-description = "Filters that sort as mail comes in. A fresh address for every signup."
+description = "Honestly—I really don't give a shit about email clients. Any will do and they all work basically the same. This is the one I have now."
 flavour = "You've got mail."
 license = "Closed"
 cost = "Free"
 logoBy = "Apple"
+logo = "apple-mail.svg"
 
 [[params.sections.apps]]
 name = "NewsBoat"
 category = "RSS"
-description = "Every site in one terminal list. Read, tag and open with a keystroke."
-flavour = "The news, minus the noise."
+description = "Hands down the best RSS reader I ever tried."
+flavour = "Sock it to me!"
 license = "MIT"
 cost = "Free"
 url = "https://newsboat.org"
+logoBy = "Newsboat"
+logo = "newsboat.svg"
 
-[[params.sections]]
-type = "text"
-heading = "LibreWolf extensions"
-text = """
-- uBlock
-- I still don't care about cookies
-- NoScript
-- SponsorBlock
-"""
+# [[params.sections]]
+# type = "text"
+# heading = "LibreWolf extensions"
+# text = """
+# - uBlock
+# - I still don't care about cookies
+# - NoScript
+# - SponsorBlock
+# """
 
-[[params.sections]]
-type = "text"
-heading = "iOS"
-text = """
-- Music: Amperfy
-- Gallery: Immich
-- Entertainment: Jellyfin
-- Browser: Orion
-"""
-
-[[params.sections]]
-type = "text"
-heading = "TBD"
-text = "This list is sad and will get improved upon."
 +++
