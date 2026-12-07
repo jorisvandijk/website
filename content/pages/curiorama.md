@@ -15,7 +15,6 @@ A place for storing other things is needed. Curiosa. Random stuff. This is that 
   links = [
     { name = "Homelab", url = "/homelab/" },
     { name = "Life Stack", url = "/stack/" },
-    { name = "Applications", url = "/apps/" },
   ]
 
 [[params.sections]]
@@ -24,6 +23,7 @@ A place for storing other things is needed. Curiosa. Random stuff. This is that 
   inline = true
   links = [
     { name = "Places", url = "/places/" },
+    { name = "Applications", url = "/apps/" },
   ]
 
 [[params.sections]]
