@@ -97,7 +97,7 @@ logo = "home-assistant.svg"
 [[params.sections.apps]]
 name = "Malum"
 category = "Window manager"
-description = "Joris' personal macOS Window Manager. Still in beta."
+description = "My personal macOS Window Manager. Still in beta."
 flavour = "Bad Apple."
 license = "MIT"
 cost = "Free"
