@@ -63,13 +63,6 @@ They call the internet a web and it is. So these links are like silk threads to 
       next = "https://static.quest/next?host=jorisvandijk.com",
       random = "https://static.quest/random",
     },
-    {
-      name = "Retronaut",
-      url = "https://webring.dinhe.net/",
-      prev = "https://webring.dinhe.net/prev/jorisvandijk.com/links",
-      next = "https://webring.dinhe.net/next/jorisvandijk.com/links",
-      random = "https://webring.dinhe.net/random",
-    },
   ]
 
 [[params.sections]]
