@@ -66,8 +66,8 @@ They call the internet a web and it is. So these links are like silk threads to 
     {
       name = "Retronaut",
       url = "https://webring.dinhe.net/",
-      prev = "https://webring.dinhe.net/prev/jorisvandijk.com",
-      next = "https://webring.dinhe.net/next/jorisvandijk.com",
+      prev = "https://webring.dinhe.net/prev/jorisvandijk.com/links",
+      next = "https://webring.dinhe.net/next/jorisvandijk.com/links",
       random = "https://webring.dinhe.net/random",
     },
   ]
